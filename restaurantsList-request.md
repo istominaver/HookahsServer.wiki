@@ -8,7 +8,7 @@ responce
 
     "action":"restaurantsList",
 
-⋅⋅⋅"data":
+    "data":
 
 ⋅⋅⋅⋅⋅⋅[
 
