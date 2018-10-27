@@ -1,6 +1,6 @@
 Method : **put**
 
-Path : **/mixesList**
+Path : **/makeOrder**
 
 Request body:
 
