@@ -1,6 +1,6 @@
-Path : **/restaurantsList**
-
 Method : **get**
+
+Path : **/restaurantsList**
 
 Responce:
 
