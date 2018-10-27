@@ -2,7 +2,7 @@ Method : **put**
 
 Path : **/mixesList**
 
-Body:
+Request body:
 
     {
     "phone":"0",
