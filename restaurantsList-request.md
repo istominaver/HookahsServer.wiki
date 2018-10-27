@@ -6,7 +6,7 @@ responce
 
 {
 
-   "action":"restaurantsList",
+    "action":"restaurantsList",
 
 ⋅⋅⋅"data":
 
