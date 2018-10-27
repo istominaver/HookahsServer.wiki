@@ -5,7 +5,6 @@
 responce
 
     {  
-    
     "action":"restaurantsList",
     "result":"ok",
     "reqestId":1540645111699,
