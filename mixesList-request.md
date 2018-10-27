@@ -9,6 +9,7 @@ Request body:
     }
 
 Response:
+
     {
     "action": "mixesList",
     "result": "ok",
