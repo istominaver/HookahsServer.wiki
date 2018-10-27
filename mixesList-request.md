@@ -11,11 +11,11 @@ Body:
       [
         {
             "mixId": "2", 
-             "number":"2"
+            "number":"2"
          },
          {
-              "mixId": "23",
-              "number":"2"
+             "mixId": "23",
+             "number":"2"
           }
       ],
     "hookahMakerId":"0",
