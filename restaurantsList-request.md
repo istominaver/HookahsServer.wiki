@@ -2,7 +2,7 @@ Path : **/restaurantsList**
 
 Method : **get**
 
-**responce**
+Responce:
 
     {  
     "action":"restaurantsList",
