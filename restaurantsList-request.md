@@ -1,8 +1,8 @@
-**Path** : /restaurantsList
+Path : **/restaurantsList**
 
-**Method** : get
+Method : **get**
 
-responce
+**responce**
 
     {  
     "action":"restaurantsList",
