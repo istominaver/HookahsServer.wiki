@@ -14,10 +14,10 @@ Request exemple:
 Response:
 
     {
-   "action":"mixesList",
-   "result":"ok",
-   "reqId":"1540760755020",
-   "data":{
+    "action":"mixesList",
+    "result":"ok",
+    "reqId":"1540760755020",
+    "data":{
       "restaurantId":"0",
       "categories":[
          {
