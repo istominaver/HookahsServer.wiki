@@ -12,7 +12,7 @@ Requests :
 
 * [makeOrder](https://github.com/istominaver/HookahsServer/wiki/mixesList-request)
 
-* **mixesList**
+* [mixesList](https://github.com/istominaver/HookahsServer/wiki/mixesList-request)
 
 * **ordersList**
 
