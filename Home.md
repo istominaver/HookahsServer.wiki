@@ -1,1 +1,20 @@
-Welcome to the HookahsServer wiki!
+Protocol : **http**
+
+Host (test) : **localhost**
+
+Port : **8081** 
+
+Requests :
+ 
+* [restaurantsList](https://github.com/istominaver/HookahsServer/wiki/restaurantsList-request)
+
+* [makeOrder](https://github.com/istominaver/HookahsServer/wiki/mixesList-request)
+
+* **mixesList**
+
+* **ordersList**
+
+* **hookahMakersList**
+
+
+
