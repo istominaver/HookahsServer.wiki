@@ -7,10 +7,9 @@ Responce:
     {  
     "action":"restaurantsList",
     "result":"ok",
-    "reqestId":1540645111699,
-    "requestData":{},
+    "reqId":1540645111699,
     "data":{  
-      "restaurantsList":[  
+      "restaurants":[  
          {  
             "workTimeString":"Пн: 11:00–23:00\nВт: 11:00–23:00\nСр: 11:00–23:00\nЧт: 11:00–23:00\nПт: 11:00–00:00\nСб: 11:00–00:00\nВс: 11:00–23:00",
             "photos":[  
