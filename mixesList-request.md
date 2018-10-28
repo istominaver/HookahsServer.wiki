@@ -14,7 +14,6 @@ Request exemple:
 Response:
 
     {
-
    "action":"mixesList",
    "result":"ok",
    "reqId":"1540760755020",
