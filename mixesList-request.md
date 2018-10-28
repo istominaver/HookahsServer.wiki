@@ -4,7 +4,7 @@ Path : **/mixesList**
 
 Query parameters:
 
-| name        | value           |
+| Тame        | Value           |
 | ------------- |:-------------:| 
 | restaurantId     | string with restaurant identification, restaurantId from [restaurantsList request](https://github.com/istominaver/HookahsServer/wiki/restaurantsList-request) |
 
