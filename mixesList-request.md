@@ -3,9 +3,10 @@ Method : **get**
 Path : **/mixesList**
 
 Query parameters:
-  
-    name : restaurantId
-    value: string with restaurant identification, restaurantId from [restaurantsList request](https://github.com/istominaver/HookahsServer/wiki/restaurantsList-request)
+
+| name        | value           |
+| ------------- |:-------------:| 
+| restaurantId     | string with restaurant identification, restaurantId from [restaurantsList request](https://github.com/istominaver/HookahsServer/wiki/restaurantsList-request) |
 
 Request exemple:
 
