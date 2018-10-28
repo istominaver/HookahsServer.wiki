@@ -1,12 +1,15 @@
-Method : **post**
+Method : **get**
 
 Path : **/mixesList**
 
-Request body:
+Query parameters:
+  
+    name : restaurantId
+    value: string with restaurant identification, restaurantId from [restaurantsList request](https://github.com/istominaver/HookahsServer/wiki/restaurantsList-request)
 
-    {   
-    "restaurantId":"0"
-    }
+Request exemple:
+
+    http://<host>:<port>/mixesList?restaurantId=0
 
 Response:
 
