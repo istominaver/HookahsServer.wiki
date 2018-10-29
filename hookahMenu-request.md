@@ -22,7 +22,7 @@ Response:
       "restaurantId":"0",
       "categories":[
          {
-            "imgUrl":"https://stopparodontoz.ru/wp-content/uploads/2017/04/privkus-kislogo-1.png",
+            "imageURL":"https://stopparodontoz.ru/wp-content/uploads/2017/04/privkus-kislogo-1.png",
             "name":"Кислые",
             "categoryId":"sour",
             "mixes":[
@@ -50,7 +50,7 @@ Response:
                         "sort":"Вишня"
                      }
                   ],
-                  "imgUrl":"https://ru.inshaker.com/uploads/cocktail/hires/272/1536956226-Sour-Cherry__highres.jpg",
+                  "imageURL":"https://ru.inshaker.com/uploads/cocktail/hires/272/1536956226-Sour-Cherry__highres.jpg",
                   "restaurantId":"0"
                },
                {
@@ -77,7 +77,7 @@ Response:
                         "sort":"Клюквиум"
                      }
                   ],
-                  "imgUrl":"https://www.bigjuiceuk.co.uk/img/p/9/1/91.jpg",
+                  "imageURL":"https://www.bigjuiceuk.co.uk/img/p/9/1/91.jpg",
                   "restaurantId":"0"
                },
                {
@@ -104,7 +104,7 @@ Response:
                         "sort":"Клюква"
                      }
                   ],
-                  "imgUrl":"https://st.depositphotos.com/1976935/2107/i/950/depositphotos_21075833-stock-photo-background-of-heap-fresh-red.jpg",
+                  "imageURL":"https://st.depositphotos.com/1976935/2107/i/950/depositphotos_21075833-stock-photo-background-of-heap-fresh-red.jpg",
                   "restaurantId":"0"
                },
                {
@@ -131,7 +131,7 @@ Response:
                         "sort":"Имбирный коктейль"
                      }
                   ],
-                  "imgUrl":"https://images.ua.prom.st/781624864_w640_h640_130_12.jpg",
+                  "imageURL":"https://images.ua.prom.st/781624864_w640_h640_130_12.jpg",
                   "restaurantId":"0"
                },
                {
@@ -158,7 +158,7 @@ Response:
                         "sort":"Апельсин"
                      }
                   ],
-                  "imgUrl":"https://infohookah.ru/wp-content/uploads/2017/12/680035-citrus-8fcd7.jpg",
+                  "imageURL":"https://infohookah.ru/wp-content/uploads/2017/12/680035-citrus-8fcd7.jpg",
                   "restaurantId":"0"
                },
                {
@@ -185,7 +185,7 @@ Response:
                         "sort":"Mango Lassi"
                      }
                   ],
-                  "imgUrl":"http://sushi-town.com.ua/wp-content/uploads/2017/10/%D0%9C%D0%BE%D1%85%D0%B8%D1%82%D0%BE-600x600.jpg",
+                  "imageURL":"http://sushi-town.com.ua/wp-content/uploads/2017/10/%D0%9C%D0%BE%D1%85%D0%B8%D1%82%D0%BE-600x600.jpg",
                   "restaurantId":"0"
                },
                {
@@ -208,7 +208,7 @@ Response:
                         "sort":"Танжериниус"
                      }
                   ],
-                  "imgUrl":"https://www.almanaturals.net/sites/default/files/product-images/lemon.jpg",
+                  "imageURL":"https://www.almanaturals.net/sites/default/files/product-images/lemon.jpg",
                   "restaurantId":"0"
                },
                {
@@ -235,7 +235,7 @@ Response:
                         "sort":"Lime Lychee"
                      }
                   ],
-                  "imgUrl":"http://www.menu.ck.ua/wp-content/uploads/cosmopolitan.jpg",
+                  "imageURL":"http://www.menu.ck.ua/wp-content/uploads/cosmopolitan.jpg",
                   "restaurantId":"0"
                },
                {
@@ -262,7 +262,7 @@ Response:
                         "sort":"Вишня"
                      }
                   ],
-                  "imgUrl":"https://edaplus.info/food_pictures/cherry.jpg",
+                  "imageURL":"https://edaplus.info/food_pictures/cherry.jpg",
                   "restaurantId":"0"
                }
             ]
@@ -296,7 +296,7 @@ Response:
                         "sort":"Milk Chocolate"
                      }
                   ],
-                  "imgUrl":"https://кальян.рф/wp-content/uploads/2016/11/persiki-v-shokolade-vkys-tabaka.jpg",
+                  "imageURL":"https://кальян.рф/wp-content/uploads/2016/11/persiki-v-shokolade-vkys-tabaka.jpg",
                   "restaurantId":"0"
                },
                {
@@ -323,7 +323,7 @@ Response:
                         "sort":"Supernova"
                      }
                   ],
-                  "imgUrl":"https://кальян.рф/wp-content/uploads/2016/11/myatno-shokoladnyy-tabak-v-kalian.jpg",
+                  "imageURL":"https://кальян.рф/wp-content/uploads/2016/11/myatno-shokoladnyy-tabak-v-kalian.jpg",
                   "restaurantId":"0"
                },
                {
@@ -350,7 +350,7 @@ Response:
                         "sort":"Сливки"
                      }
                   ],
-                  "imgUrl":"https://кальян.рф/wp-content/uploads/2016/05/sladkie-vkusy-kaljanov.jpg",
+                  "imageURL":"https://кальян.рф/wp-content/uploads/2016/05/sladkie-vkusy-kaljanov.jpg",
                   "restaurantId":"0"
                },
                {
@@ -377,7 +377,7 @@ Response:
                         "sort":"Апельсин"
                      }
                   ],
-                  "imgUrl":"https://кальян.рф/wp-content/uploads/2016/05/sladkij-tabak-kaljana.jpg",
+                  "imageURL":"https://кальян.рф/wp-content/uploads/2016/05/sladkij-tabak-kaljana.jpg",
                   "restaurantId":"0"
                },
                {
@@ -400,7 +400,7 @@ Response:
                         "sort":"Малина"
                      }
                   ],
-                  "imgUrl":"https://кальян.рф/wp-content/uploads/2016/05/kislo-sladkij-kaljan.jpg",
+                  "imageURL":"https://кальян.рф/wp-content/uploads/2016/05/kislo-sladkij-kaljan.jpg",
                   "restaurantId":"0"
                },
                {
@@ -427,7 +427,7 @@ Response:
                         "sort":"Клубника"
                      }
                   ],
-                  "imgUrl":"https://кальян.рф/wp-content/uploads/2016/05/kislo-sladkij-miks-kaljana.jpg",
+                  "imageURL":"https://кальян.рф/wp-content/uploads/2016/05/kislo-sladkij-miks-kaljana.jpg",
                   "restaurantId":"0"
                },
                {
@@ -454,7 +454,7 @@ Response:
                         "sort":"Supernova"
                      }
                   ],
-                  "imgUrl":"https://кальян.рф/wp-content/uploads/2016/11/sladkyi-miks-ot-dava-dym-1.jpg",
+                  "imageURL":"https://кальян.рф/wp-content/uploads/2016/11/sladkyi-miks-ot-dava-dym-1.jpg",
                   "restaurantId":"0"
                },
                {
@@ -477,7 +477,7 @@ Response:
                         "sort":"Ololiuqui"
                      }
                   ],
-                  "imgUrl":"https://кальян.рф/wp-content/uploads/2016/05/sladkie-vkusy-tabaka-kaljana-1068x601.jpg",
+                  "imageURL":"https://кальян.рф/wp-content/uploads/2016/05/sladkie-vkusy-tabaka-kaljana-1068x601.jpg",
                   "restaurantId":"0"
                },
                {
@@ -504,7 +504,7 @@ Response:
                         "sort":"Cotton Candy"
                      }
                   ],
-                  "imgUrl":"https://images.ua.prom.st/781624864_w640_h640_130_12.jpg",
+                  "imageURL":"https://images.ua.prom.st/781624864_w640_h640_130_12.jpg",
                   "restaurantId":"0"
                },
                {
@@ -527,13 +527,13 @@ Response:
                         "sort":"Лимон"
                      }
                   ],
-                  "imgUrl":"https://кальян.рф/wp-content/uploads/2016/11/macaron-desert-vkys-kaliana.jpg",
+                  "imageURL":"https://кальян.рф/wp-content/uploads/2016/11/macaron-desert-vkys-kaliana.jpg",
                   "restaurantId":"0"
                }
             ]
          },
          {
-            "imgUrl":"http://www.poleznenko.ru/wp-content/uploads/2013/04/mjatnyj-chaj-pohudenie.jpg",
+            "imageURL":"http://www.poleznenko.ru/wp-content/uploads/2013/04/mjatnyj-chaj-pohudenie.jpg",
             "name":"Мятные",
             "categoryId":"mint",
             "mixes":[
@@ -561,7 +561,7 @@ Response:
                         "sort":"Перечная мята"
                      }
                   ],
-                  "imgUrl":"https://kalyanmiks.ru/wp-content/uploads/2015/11/20151906113711-550x300.jpg",
+                  "imageURL":"https://kalyanmiks.ru/wp-content/uploads/2015/11/20151906113711-550x300.jpg",
                   "restaurantId":"0"
                },
                {
@@ -584,7 +584,7 @@ Response:
                         "sort":"Двойное яблоко"
                      }
                   ],
-                  "imgUrl":"https://samozames.com.ua/image/cache/catalog/statya/lime-320x320.jpgg",
+                  "imageURL":"https://samozames.com.ua/image/cache/catalog/statya/lime-320x320.jpgg",
                   "restaurantId":"0"
                },
                {
@@ -603,7 +603,7 @@ Response:
                         "sort":"Перечная мята"
                      }
                   ],
-                  "imgUrl":"https://irmag.ru/media/cache/catalog_element_popup/uploads/files/2018/07/06/766bd678b85cb9828a58e100d7b60e274545e15d.jpeg",
+             "imageURL":"https://irmag.ru/media/cache/catalog_element_popup/uploads/files/2018/07/06/766bd678b85cb9828a58e100d7b60e274545e15d.jpeg",
                   "restaurantId":"0"
                },
                {
@@ -626,13 +626,13 @@ Response:
                         "sort":"Александрийское яблоко"
                      }
                   ],
-                  "imgUrl":"https://madeser.com.ua/1542-thickbox_default/al-fakher-dva-yabloka-i-myata-50-g.jpg",
+                  "imageURL":"https://madeser.com.ua/1542-thickbox_default/al-fakher-dva-yabloka-i-myata-50-g.jpg",
                   "restaurantId":"0"
                }
             ]
          },
          {
-            "imgUrl":"https://img1.cookjournal.ru/2015/06/02/HQ3WDT0n_p1.jpg",
+            "imageURL":"https://img1.cookjournal.ru/2015/06/02/HQ3WDT0n_p1.jpg",
             "name":"Фруктовые",
             "id":"fruit",
             "mixes":[
@@ -640,7 +640,7 @@ Response:
             ]
          },
          {
-            "imgUrl":"http://creativpodiya.com/wp-content/uploads/%D1%88%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B5.jpg",
+            "imageURL":"http://creativpodiya.com/wp-content/uploads/%D1%88%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B5.jpg",
             "name":"Экзотик",
             "categoryId":"exotic",
             "mixes":[
