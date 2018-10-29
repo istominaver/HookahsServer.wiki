@@ -1,3 +1,10 @@
+Method : **get**
+
+Path : **/hookahMakersList**
+
+Responce:
+
+
     {
     "action":"hookahMakersList",
     "result":"ok",
