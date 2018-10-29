@@ -29,11 +29,11 @@ Response:
                {
                   "filling":"water",
                   "mixId":"2",
-                  "likes":"1740",
+                  "likes":1740,
                   "categoryId":"sour",
                   "strength":"middle",
                   "description":"Ярко-кислый микс с послевкусием вишни. Классический кислый микс, который поправит любое настроение.",
-                  "price":"184",
+                  "price":184,
                   "name":"Имбирный коктейль",
                   "hookahBowl":"clay",
                   "tabacсo":[
@@ -56,11 +56,11 @@ Response:
                {
                   "filling":"water",
                   "mixId":"8",
-                  "likes":"443",
+                  "likes":443,
                   "categoryId":"sour",
                   "strength":"strong",
                   "description":"Ярко-кислый вкус, советуем всем, кто хочет действительно кислого аромата.",
-                  "price":"234",
+                  "price":234,
                   "name":"Ice Lemon",
                   "hookahBowl":"clay",
                   "tabacсo":[
@@ -83,11 +83,11 @@ Response:
                {
                   "filling":"water",
                   "mixId":"1",
-                  "likes":"170",
+                  "likes":170,
                   "categoryId":"sour",
                   "strength":"middle",
                   "description":"Кислый вкус клюквы с небольшой горчинкой корки грейпфрута. Не так давно вышел новый вкус Афзала - грейпфрут, в числе других 9 вкусов. Спешите попробовать их в миксах.",
-                  "price":"222",
+                  "price":222,
                   "name":"Клюква-Грейпфрут",
                   "hookahBowl":"clay",
                   "tabacсo":[
@@ -110,11 +110,11 @@ Response:
                {
                   "filling":"water",
                   "mixId":"6",
-                  "likes":"43",
+                  "likes":43,
                   "categoryId":"sour",
                   "strength":"light",
                   "description":"Ярко-кислый вкус, советуем всем, кто хочет действительно кислого аромата.",
-                  "price":"237",
+                  "price":237,
                   "name":"Мармелданые дольки",
                   "hookahBowl":"clay",
                   "tabacсo":[
@@ -137,11 +137,11 @@ Response:
                {
                   "filling":"water",
                   "mixId":"0",
-                  "likes":"17",
+                  "likes":17,
                   "categoryId":"sour",
                   "strength":"middle",
                   "description":"Нужно взбодриться, проснуться или зарядиться энергией для новых свершений? Аромат лимона, апельсина и грейпфрута непременно пробудит активность и поднимет настроение.",
-                  "price":"222",
+                  "price":222,
                   "name":"Цитрусовый",
                   "hookahBowl":"clay",
                   "tabacсo":[
@@ -164,11 +164,11 @@ Response:
                {
                   "filling":"water",
                   "mixId":"5",
-                  "likes":"1733",
+                  "likes":1733,
                   "categoryId":"sour",
                   "strength":"strong",
                   "description":"Кисло-свежий общий вкус, манго чувствуется на выдохе.",
-                  "price":"234",
+                  "price":234,
                   "name":"Мохито",
                   "hookahBowl":"clay",
                   "tabacсo":[
@@ -191,11 +191,11 @@ Response:
                {
                   "filling":"water",
                   "mixId":"4",
-                  "likes":"1773",
+                  "likes":1773,
                   "categoryId":"sour",
                   "strength":"middle",
                   "description":"Кислый микс с мандариновым привкусом.",
-                  "price":"232",
+                  "price":232,
                   "name":"Лимон",
                   "hookahBowl":"clay",
                   "tabacсo":[
@@ -214,11 +214,11 @@ Response:
                {
                   "filling":"water",
                   "mixId":"7",
-                  "likes":"433",
+                  "likes":433,
                   "categoryId":"sour",
                   "strength":"middle",
                   "description":"Ярко-кислый вкус, советуем всем, кто хочет действительно кислого аромата.",
-                  "price":"234",
+                  "price":234,
                   "name":"Code Red",
                   "hookahBowl":"clay",
                   "tabacсo":[
@@ -241,11 +241,11 @@ Response:
                {
                   "filling":"water",
                   "mixId":"3",
-                  "likes":"1770",
+                  "likes":1770,
                   "categoryId":"sour",
                   "strength":"middle",
                   "description":"Кисло-сладкий микс с послевкусием табачного листа и кислинки Мимона.",
-                  "price":"231",
+                  "price":231,
                   "name":"Вишня",
                   "hookahBowl":"clay",
                   "tabacсo":[
@@ -275,11 +275,11 @@ Response:
                {
                   "filling":"water",
                   "mixId":"18",
-                  "likes":"43433",
+                  "likes":43433,
                   "categoryId":"sweet",
                   "strength":"light",
                   "description":"Изысканный десерт для гурманов подают не в каждом ресторане.",
-                  "price":"333",
+                  "price":333,
                   "name":"Персик в шоколаде",
                   "hookahBowl":"clay",
                   "tabacсo":[
@@ -302,11 +302,11 @@ Response:
                {
                   "filling":"water",
                   "mixId":"16",
-                  "likes":"4333",
+                  "likes":4333,
                   "categoryId":"sweet",
                   "strength":"strong",
                   "description":"Интересное сочетание свежей мяты и сладкого шкоолада в выпечке не оставляет равнодушным никого. Почему бы не использовать такой микс в шише?Наш вариант крепкий, не курите на голодный желудок 😉.",
-                  "price":"232",
+                  "price":232,
                   "name":"Шоколадно-мятный кекс",
                   "hookahBowl":"clay",
                   "tabacсo":[
@@ -329,11 +329,11 @@ Response:
                {
                   "filling":"water",
                   "mixId":"13",
-                  "likes":"173",
+                  "likes":173,
                   "categoryId":"sweet",
                   "strength":"middle",
                   "description":"Помните какой ажиотаж вызвала ванильная кока-кола в свое время? Напиток буквально сметали с магазинных прилавков. Предлагаем вспомнить вкус прошлого.",
-                  "price":"222",
+                  "price":222,
                   "name":"Vanilla Cola",
                   "hookahBowl":"clay",
                   "tabacсo":[
@@ -356,11 +356,11 @@ Response:
                {
                   "filling":"water",
                   "mixId":"9",
-                  "likes":"137",
+                  "likes":137,
                   "categoryId":"sweet",
                   "strength":"light",
                   "description":"Частенько хочется побаловаться сладким, но скоро лето и нужно беречь фигуру. Да, даже парням 😉Тем, кто любит кальян не стоит переживать — дымный может заменить любимые сладости и десерты без ущерба для вашей талии.",
-                  "price":"232",
+                  "price":232,
                   "name":"Банан в шоколаде",
                   "hookahBowl":"clay",
                   "tabacсo":[
@@ -383,11 +383,11 @@ Response:
                {
                   "filling":"water",
                   "mixId":"11",
-                  "likes":"1740",
+                  "likes":1740,
                   "categoryId":"sweet",
                   "strength":"light",
                   "description":"Микс простой, но очень приятный.",
-                  "price":"332",
+                  "price":332,
                   "name":"Мороженое с фруктами",
                   "hookahBowl":"clay",
                   "tabacсo":[
@@ -406,11 +406,11 @@ Response:
                {
                   "filling":"water",
                   "mixId":"12",
-                  "likes":"10",
+                  "likes":10,
                   "categoryId":"sweet",
                   "strength":"middle",
                   "description":"Фруктовый десерт, который не уступает в сладости выпечке.",
-                  "price":"322",
+                  "price":322,
                   "name":"Сладкое наслаждение",
                   "hookahBowl":"clay",
                   "tabacсo":[
@@ -433,11 +433,11 @@ Response:
                {
                   "filling":"water",
                   "mixId":"17",
-                  "likes":"4343",
+                  "likes":4343,
                   "categoryId":"sweet",
                   "strength":"light",
                   "description":"Микс придуман известным кальянным блогером Давой Дымом, понравится ли он вам?",
-                  "price":"122",
+                  "price":122,
                   "name":"Шоколадное мороженое с базиликом",
                   "hookahBowl":"clay",
                   "tabacсo":[
@@ -460,11 +460,11 @@ Response:
                {
                   "filling":"water",
                   "mixId":"10",
-                  "likes":"170",
+                  "likes":170,
                   "categoryId":"sweet",
                   "strength":"middle",
                   "description":"Неповторимое сочетание корицы, кардамона, вишневой косточки и цитруса. Запах зимних праздников!",
-                  "price":"334",
+                  "price":334,
                   "name":"Рождественские сладости",
                   "hookahBowl":"clay",
                   "tabacсo":[
@@ -483,11 +483,11 @@ Response:
                {
                   "filling":"water",
                   "mixId":"15",
-                  "likes":"433",
+                  "likes":433,
                   "categoryId":"sweet",
                   "strength":"light",
                   "description":"Изысканный десерт для гурманов подают не в каждом ресторане.",
-                  "price":"222",
+                  "price":222,
                   "name":"Кофейный чизкейк",
                   "hookahBowl":"clay",
                   "tabacсo":[
@@ -510,11 +510,11 @@ Response:
                {
                   "filling":"water",
                   "mixId":"14",
-                  "likes":"133",
+                  "likes":133,
                   "categoryId":"sweet",
                   "strength":"strong",
                   "description":"Пирожные, которые покорили мир, теперь в вашем кальяне 😉.",
-                  "price":"122",
+                  "price":122,
                   "name":"Французский макарон",
                   "hookahBowl":"clay",
                   "tabacсo":[
@@ -540,11 +540,11 @@ Response:
                {
                   "filling":"water",
                   "mixId":"22",
-                  "likes":"120",
+                  "likes":120,
                   "categoryId":"mint",
                   "strength":"middle",
                   "description":"Как освежиться в летнюю жару кальянчиком? Думаете, не получится – ошибаетесь! Специально для любителей летнего релакса в компании друзей и, конечно, кальяна.",
-                  "price":"134",
+                  "price":134,
                   "name":"Свежий разговор",
                   "hookahBowl":"clay",
                   "tabacсo":[
@@ -567,11 +567,11 @@ Response:
                {
                   "filling":"water",
                   "mixId":"19",
-                  "likes":"137",
+                  "likes":137,
                   "categoryId":"mint",
                   "strength":"light",
                   "description":"Как освежиться в летнюю жару кальянчиком? Думаете, не получится – ошибаетесь! Специально для любителей летнего релакса в компании друзей и, конечно, кальяна. Приятного расслабления!",
-                  "price":"123",
+                  "price":123,
                   "name":"Ямайка",
                   "hookahBowl":"clay",
                   "tabacсo":[
@@ -590,11 +590,11 @@ Response:
                {
                   "filling":"water",
                   "mixId":"20",
-                  "likes":"1370",
+                  "likes":1370,
                   "categoryId":"mint",
                   "strength":"middle",
                   "description":"Как освежиться в летнюю жару кальянчиком? Думаете, не получится – ошибаетесь! Специально для любителей летнего релакса в компании друзей и, конечно, кальяна. Легкого понимания!",
-                  "price":"218",
+                  "price":218,
                   "name":"Тик Так",
                   "hookahBowl":"clay",
                   "tabacсo":[
@@ -609,11 +609,11 @@ Response:
                {
                   "filling":"water",
                   "mixId":"21",
-                  "likes":"1730",
+                  "likes":1730,
                   "categoryId":"mint",
                   "strength":"light",
                   "description":"Как освежиться в летнюю жару кальянчиком? Думаете, не получится – ошибаетесь! Специально для любителей летнего релакса в компании друзей и, конечно, кальяна. Благородных мыслей!",
-                  "price":"183",
+                  "price":183,
                   "name":"Современный эстет",
                   "hookahBowl":"clay",
                   "tabacсo":[
@@ -634,7 +634,7 @@ Response:
          {
             "imageURL":"https://img1.cookjournal.ru/2015/06/02/HQ3WDT0n_p1.jpg",
             "name":"Фруктовые",
-            "id":"fruit",
+            "categoryId":"fruit",
             "mixes":[
 
             ]
