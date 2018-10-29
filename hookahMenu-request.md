@@ -1,6 +1,6 @@
 Method : **get**
 
-Path : **/mixesList**
+Path : **/hookahMenu**
 
 Query parameters:
 
