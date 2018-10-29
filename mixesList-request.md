@@ -24,7 +24,7 @@ Response:
          {
             "imgUrl":"https://stopparodontoz.ru/wp-content/uploads/2017/04/privkus-kislogo-1.png",
             "name":"Кислые",
-            "id":"sour",
+            "categoryId":"sour",
             "mixes":[
                {
                   "filling":"water",
@@ -270,7 +270,7 @@ Response:
          {
             "imgUrl":"https://shkolazhizni.ru/img/content/i101/101692_or.jpg",
             "name":"Сладкие",
-            "id":"sweet",
+            "categoryId":"sweet",
             "mixes":[
                {
                   "filling":"water",
@@ -535,7 +535,7 @@ Response:
          {
             "imgUrl":"http://www.poleznenko.ru/wp-content/uploads/2013/04/mjatnyj-chaj-pohudenie.jpg",
             "name":"Мятные",
-            "id":"mint",
+            "categoryId":"mint",
             "mixes":[
                {
                   "filling":"water",
@@ -642,7 +642,7 @@ Response:
          {
             "imgUrl":"http://creativpodiya.com/wp-content/uploads/%D1%88%D0%B0%D0%BC%D0%BF%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B5.jpg",
             "name":"Экзотик",
-            "id":"exotic",
+            "categoryId":"exotic",
             "mixes":[
 
             ]
