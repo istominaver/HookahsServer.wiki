@@ -268,7 +268,7 @@ Response:
             ]
          },
          {
-            "imgUrl":"https://shkolazhizni.ru/img/content/i101/101692_or.jpg",
+            "imageURL":"https://shkolazhizni.ru/img/content/i101/101692_or.jpg",
             "name":"Сладкие",
             "categoryId":"sweet",
             "mixes":[
