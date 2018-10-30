@@ -2,6 +2,8 @@ Method : **get**
 
 Path : **/hookahMakersList**
 
+//add filters
+
 Responce:
 
 
