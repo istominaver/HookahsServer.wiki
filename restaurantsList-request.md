@@ -16,7 +16,7 @@ Responce:
                "https://media-cdn.tripadvisor.com/media/photo-s/13/4b/c0/bd/panda-hookah.jpg",
                "https://i.ytimg.com/vi/gEcVRgayFUM/maxresdefault.jpg"
             ],
-            "likes":"41",
+            "likes":41,
             "contacts":"Телефон: 097 997 8800",
             "workTimeDescription":"Пн: 11:00–23:00\nВт: 11:00–23:00\nСр: 11:00–23:00\nЧт: 11:00–23:00\nПт: 11:00–00:00\nСб: 11:00–00:00\nВс: 11:00–23:00",
             "workTime":{
@@ -44,7 +44,7 @@ Responce:
                "https://media-cdn.tripadvisor.com/media/photo-s/03/25/1b/92/phoenix-bar-bistro.jpg",
                "https://media.lasvegasweekly.com/img/photos/2015/02/17/The_Phoenix_cr_Nick_Coletsos_t1000.jpg?c76bf34eada957f64a0b14990027a576ff9bf379"
             ],
-            "likes":"44",
+            "likes":44,
             "contacts":"Телефон: 097 997 8800",
             "workTimeDescription":"Пн: 11:00–18:00\nВт: 11:00–23:00\nСр: 11:00–23:00\nЧт: 11:00–23:00\nПт: 11:00–00:00\nСб: 11:00–00:00\nВс: 11:00–23:00",
             "workTime":{
@@ -72,7 +72,7 @@ Responce:
                "https://i.ytimg.com/vi/OerVJUou7Bo/maxresdefault.jpg",
                "https://static.dezeen.com/uploads/2018/02/patent-pending-patent-coffee-nomad-manhattan-ne-york-carpenter-mason-simmer_dezeen_hero1-852x479.jpg"
             ],
-            "likes":"41",
+            "likes":41,
             "contacts":"Телефон: 097 997 8800",
             "workTimeDescription":"Пн: 11:00–18:00\nВт: 11:00–23:00\nСр: 11:00–23:00\nЧт: 11:00–23:00\nПт: 11:00–00:00\nСб: 11:00–00:00\nВс: 11:00–23:00",
             "workTime":{
@@ -100,7 +100,7 @@ Responce:
                "https://objor.com/uploads/posts/2018-2/8485-8-5a7dcb596556d.jpeg",
                "https://i8.photo.2gis.com/images/branch/105/14777436288765488_43fa_946x156.jpg"
             ],
-            "likes":"46",
+            "likes":46,
             "contacts":"Телефон: 097 997 8800",
             "workTimeDescription":"Пн: 11:00–23:00\nВт: 11:00–23:00\nСр: 11:00–23:00\nЧт: 11:00–23:00\nПт: 11:00–00:00\nСб: 11:00–00:00\nВс: 11:00–23:00",
             "workTime":{
@@ -128,7 +128,7 @@ Responce:
                "https://igx.4sqi.net/img/general/558x200/393951819_1N5Eb1Gzq7SA9XhfwX_YjFv-yrJYQd3Q-S6jDqXDAa0.jpg",
                "https://igx.4sqi.net/img/general/200x200/170794042_SAXH5xx4u84iOQ0W-0kLwia6OpWBx7o7sIZCEVWN_eA.jpg"
             ],
-            "likes":"499",
+            "likes":499,
             "contacts":"Телефон: 097 997 8800",
             "workTimeDescription":"Пн: 11:00–18:00\nВт: 11:00–23:00\nСр: 11:00–23:00\nЧт: 11:00–23:00\nПт: 11:00–00:00\nСб: 11:00–00:00\nВс: 11:00–23:00",
             "workTime":{
@@ -156,7 +156,7 @@ Responce:
                "https://his.ua/img/articles/cROJ8IK1l5.jpg",
                "https://his.ua/img/articles/q4AWMc3fMm.jpg"
             ],
-            "likes":"1324567",
+            "likes":1324567,
             "contacts":"Телефон: 097 997 8800",
             "workTimeDescription":"Пн: 11:00–23:00\nВт: 11:00–23:00\nСр: 11:00–23:00\nЧт: 11:00–23:00\nПт: 11:00–00:00\nСб: 11:00–00:00\nВс: 11:00–23:00",
             "workTime":{
@@ -184,7 +184,7 @@ Responce:
                "https://cdn6.pokupon.ua/uploaded/merchant_page_images/28574/data/large1200/%D1%81%D0%BC%D0%BE%D0%BA%D0%B83.jpg",
                "https://scontent-atl3-1.cdninstagram.com/vp/8023d44ab3dd4a865f0e95dfbc6a57b8/5C2A34F4/t51.2885-15/e35/31738534_224279101668555_4776385743507423232_n.jpg"
             ],
-            "likes":"43",
+            "likes":43,
             "contacts":"Телефон: 097 997 8800",
             "workTimeDescription":"Пн: 11:00–23:00\nВт: 11:00–23:00\nСр: 11:00–23:00\nЧт: 11:00–23:00\nПт: 11:00–00:00\nСб: 11:00–00:00\nВс: 11:00–23:00",
             "workTime":{
@@ -212,7 +212,7 @@ Responce:
                "https://igx.4sqi.net/img/general/200x200/34613037_DX9zKDUQkJua4WiCW2HXpjBC0_br7jBak4Xhd-_0gVk.jpg",
                "https://igx.4sqi.net/img/general/200x200/142054788_1HJQqF-jjflIpmXrQha74Zq541nVZ8NxefjgQKP3n1o.jpg"
             ],
-            "likes":"45",
+            "likes":45,
             "contacts":"Телефон: 097 997 8800",
             "workTimeDescription":"Пн: 11:00–23:00\nВт: 11:00–23:00\nСр: 11:00–23:00\nЧт: 11:00–23:00\nПт: 11:00–00:00\nСб: 11:00–00:00\nВс: 11:00–23:00",
             "workTime":{
@@ -240,7 +240,7 @@ Responce:
                "https://igx.4sqi.net/img/general/200x200/27644348_d0s0d5Ir1xxLDUEbcTpqohL_6Vv_GfYY9r8Htj_femQ.jpg",
                "https://cdn5.pokupon.ua/uploaded/merchant_pages/19267/logos/original/%D0%B4%D0%B6%D0%B5%D0%BC%D0%B8.PNG"
             ],
-            "likes":"41",
+            "likes":41,
             "contacts":"Телефон: 097 997 8800",
             "workTimeDescription":"Пн: 11:00–18:00\nВт: 11:00–23:00\nСр: 11:00–23:00\nЧт: 11:00–23:00\nПт: 11:00–00:00\nСб: 11:00–00:00\nВс: 11:00–23:00",
             "workTime":{
@@ -268,7 +268,7 @@ Responce:
                "https://cdn2.pokupon.ua/uploaded/new_campaign_pictures/251642/data/main720x340/4.jpg",
                "https://scontent-dfw5-1.cdninstagram.com/vp/05fdf6596d06fce84348b2f93d1c9a4a/5C06D347/t51.2885-15/e35/s480x480/38527117_684942935202267_2766264246374236160_n.jpg"
             ],
-            "likes":"48",
+            "likes":48,
             "contacts":"Телефон: 097 997 8800",
             "workTimeDescription":"Пн: 11:00–23:00\nВт: 11:00–23:00\nСр: 11:00–23:00\nЧт: 11:00–23:00\nПт: 11:00–00:00\nСб: 11:00–00:00\nВс: 11:00–23:00",
             "workTime":{
