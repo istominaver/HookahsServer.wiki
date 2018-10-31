@@ -16,7 +16,7 @@ Requests :
 
 * **ordersList**
 
-* [hookahMastersList](https://github.com/istominaver/HookahsServer/wiki/hookahMakersList-request)
+* [hookahMastersList](https://github.com/istominaver/HookahsServer/wiki/hookahMastersList-request)
 
 * **estimate**
 
