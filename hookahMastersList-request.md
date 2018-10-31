@@ -7,26 +7,26 @@ Path : **/hookahMakersList**
 Responce:
 
 
-    {
-    "action":"hookahMakersList",
+     {
+    "action":"hookahMastersList",
     "result":"ok",
-    "reqId":"1540847910080",
+    "reqId":"1541009782089",
     "data":{
       "hookahMakers":[
          {
-            "info":"lkjhgfhjk.",
-            "photo":"https://i.work.ua/sent_photo/2/7/b/27bb87b44bf56ef5c71439c8b2dc2ca7.jpg",
+            "imageUrl":"https://i.work.ua/sent_photo/2/7/b/27bb87b44bf56ef5c71439c8b2dc2ca7.jpg",
+            "hookahMasterId":"6",
             "likes":676567,
-            "hookahMakerId":"6",
+            "description":"lkjhgfhjk.",
             "restourantId":"1",
             "name":"S",
             "atWork":"true"
          },
          {
-            "info":"lkjhgfhjk.",
-            "photo":"https://media-cdn.tripadvisor.com/media/photo-s/0b/ab/fb/1f/caption.jpg",
+            "imageUrl":"https://media-cdn.tripadvisor.com/media/photo-s/0b/ab/fb/1f/caption.jpg",
+            "hookahMasterId":"5",
             "likes":667,
-            "hookahMakerId":"5",
+            "description":"lkjhgfhjk.",
             "restourantId":"0",
             "name":"SG",
             "atWork":"true"
