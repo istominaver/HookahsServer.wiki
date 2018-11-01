@@ -5,7 +5,7 @@ Path : **/hookahMakersList**
 Query parameters:
 
 | Name        | Required           | Value           |
-| ------------- |:-------------:|:-------------| 
+| :------------- |:-------------:|:-------------| 
 | restaurantId     |N| string with restaurant identification, restaurantId from [restaurantsList request](https://github.com/istominaver/HookahsServer/wiki/restaurantsList-request) |
 | city     |N| string with city name (Cyrillic) |
 
