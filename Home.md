@@ -10,7 +10,7 @@ Requests :
  
 * [restaurantsList](https://github.com/istominaver/HookahsServer/wiki/restaurantsList-request)
 
-* [makeOrder](https://github.com/istominaver/HookahsServer/wiki/mixesList-request)
+* [makeOrder](https://github.com/istominaver/HookahsServer/wiki/makeOrder-request)
 
 * [hookahMenu](https://github.com/istominaver/HookahsServer/wiki/hookahMenu-request)
 
