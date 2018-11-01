@@ -5,23 +5,25 @@ Path : **/hookahMakersList**
 Query parameters:
 
 | Name        | Required           |Value           |
-| ------------- |:-------------:|:-------------:| 
+| ------------- |:-------------:|:-------------| 
 | restaurantId     |N| string with restaurant identification, restaurantId from [restaurantsList request](https://github.com/istominaver/HookahsServer/wiki/restaurantsList-request) |
 | city     |N| string with city name (Cyrillic) |
 
-Request exemple:
-
 You can make request with one of the filters:
+  1. city
+  2. restaurantId
+
+Request exemples:
 
 1. Receive hookah makers list by city "Днепр":
 
     http://<host>:<port>/hookahMakersList?city=Днепр
 
+Response:
+
 2. Receive hookah makers list by restaurantId "0":
 
     http://<host>:<port>/hookahMakersList?restaurantId=0
-
-
 
 Responce:
 
