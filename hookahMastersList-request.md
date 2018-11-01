@@ -19,13 +19,13 @@ Request exemples:
 
 1. Receive hookah makers list by city "Днепр":
 
-    http://<host>:<port>/hookahMakersList?city=Днепр
+      http://<host>:<port>/hookahMakersList?city=Днепр
 
 Response:
 
 2. Receive hookah makers list by restaurantId "0":
 
-    http://<host>:<port>/hookahMakersList?restaurantId=0
+      http://<host>:<port>/hookahMakersList?restaurantId=0
 
 Responce:
 
