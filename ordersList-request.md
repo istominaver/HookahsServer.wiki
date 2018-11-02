@@ -6,8 +6,7 @@ Query parameters:
 
 | Name        | Required           | Value           |
 | :------------- |:-------------:|:-------------| 
-| hookahMastersId     |N| string with hookah master identification, who 	
-works on order |
+| hookahMastersId     |N| string with hookah master identification, who works on order |
 | clientId     |N| string with client identification |
 
 You can make request with one of the filters:
