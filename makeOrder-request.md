@@ -17,7 +17,6 @@ Request body:
           "number": "1"
         }
       ],
-      "orderId": "154065043",
       "payment": "false",
       "phone": "0",
       "placeId": "12",
