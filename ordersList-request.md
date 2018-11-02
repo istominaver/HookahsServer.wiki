@@ -1,5 +1,3 @@
-# ХХХ The page needs editing ХХХ
-
 Method : **get**
 
 Path : **/ordersList**
