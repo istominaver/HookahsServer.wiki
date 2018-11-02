@@ -1,4 +1,35 @@
-    {  
+# ХХХ The page needs editing ХХХ
+
+Method : **get**
+
+Path : **/hookahMakersList**
+
+Query parameters:
+
+| Name        | Required           | Value           |
+| :------------- |:-------------:|:-------------| 
+| restaurantId     |N| string with restaurant identification, restaurantId from [restaurantsList request](https://github.com/istominaver/HookahsServer/wiki/restaurantsList-request) |
+| city     |N| string with city name (Cyrillic) |
+
+You can make request with one of the filters:
+  1. hookahMastersId
+  2. clientId
+
+Request exemples:
+
+1. Receive list of orders list by hookah master:
+
+        http://<host>:<port>/hookahMakersList?hookahMastersId=0
+
+Response:
+
+2. Receive list of orders by client:
+
+        http://<host>:<port>/ordersList?clientId=3
+
+Responce:
+  
+  {  
     "action":"hookahMastersList",
     "result":"ok",
     "reqId":"1541140584450",
