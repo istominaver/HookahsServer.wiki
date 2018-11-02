@@ -20,5 +20,7 @@ Requests :
 
 * **estimate**
 
+* **auth**
+
 
 
