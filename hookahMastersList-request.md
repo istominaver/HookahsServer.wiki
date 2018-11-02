@@ -17,13 +17,17 @@ You can make request with one of the filters:
 
 Request exemples:
 
-1. Receive hookah makers list by city "Днепр":
+1. Receive list with all of the hookah masters:
+
+        http://<host>:<port>/hookahMakersList
+
+2. Receive hookah masters list by city "Днепр":
 
         http://<host>:<port>/hookahMakersList?city=Днепр
 
 Response:
 
-2. Receive hookah makers list by restaurantId "0":
+3. Receive hookah masters list by restaurantId "0":
 
         http://<host>:<port>/hookahMakersList?restaurantId=0
 
