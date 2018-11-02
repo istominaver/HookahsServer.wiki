@@ -1,4 +1,4 @@
-Method : **put**
+Method : **post**
 
 Path : **/makeOrder**
 
