@@ -2,14 +2,14 @@
 
 Method : **get**
 
-Path : **/hookahMakersList**
+Path : **/ordersList**
 
 Query parameters:
 
 | Name        | Required           | Value           |
 | :------------- |:-------------:|:-------------| 
-| restaurantId     |N| string with restaurant identification, restaurantId from [restaurantsList request](https://github.com/istominaver/HookahsServer/wiki/restaurantsList-request) |
-| city     |N| string with city name (Cyrillic) |
+| hookahMastersId     |N| string with hookah master identification, who  |
+| clientId     |N| string with city name (Cyrillic) |
 
 You can make request with one of the filters:
   1. hookahMastersId
