@@ -5,21 +5,22 @@ Path : **/makeOrder**
 Request body:
 
     {
-    "phone":"0",
-    "clientName":"clientName",
-    "hookahs":
-      [
+      "amount": 334,
+      "clientId": "3",
+      "clientName": "clientName",
+      "condition": "processing",
+      "guestsNumber": "8",
+      "hookahMastersId": "0",
+      "hookahs": [
         {
-            "mixId": "2", 
-            "number":"2"
-         },
-         {
-             "mixId": "23",
-             "number":"2"
-          }
+          "mixId": "3",
+          "number": "1"
+        }
       ],
-    "hookahMakerId":"0",
-    "time":"time",
-    "restaurantId":"0",
-    "guestsNumber":"8"
+      "orderId": "154065043",
+      "payment": "false",
+      "phone": "0",
+      "placeId": "12",
+      "restaurantId": "0",
+      "time": "123"
     }
