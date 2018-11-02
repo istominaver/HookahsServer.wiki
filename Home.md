@@ -14,7 +14,7 @@ Requests :
 
 * [hookahMenu](https://github.com/istominaver/HookahsServer/wiki/hookahMenu-request)
 
-* **ordersList**
+* [ordersList](https://github.com/istominaver/HookahsServer/wiki/ordersList-request)
 
 * [hookahMastersList](https://github.com/istominaver/HookahsServer/wiki/hookahMastersList-request)
 
