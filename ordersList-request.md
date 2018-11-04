@@ -29,6 +29,8 @@ ordersList - list of orders objects, that contains next parameters:
 | tableNumber     |Y| string with table number, where client sits |
 | restaurantId     |Y| string with restaurant identification, restaurantId from [restaurantsList request](https://github.com/istominaver/HookahsServer/wiki/restaurantsList-request) |
 | dueDate     |Y| string with date of order |
+| condition     |Y| string with current condition of order |
+| payment     |Y| string that identifies if payment was done |
 
 Request exemples:
 
