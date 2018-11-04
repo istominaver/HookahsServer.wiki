@@ -6,18 +6,18 @@ Query parameters:
 
 | Name        | Required           | Value           |
 | :------------- |:-------------:|:-------------| 
-| hookahMastersId     |N| string with hookah master identification, who works on order |
+| hookahMasterId     |N| string with hookah master identification, who works on order |
 | clientId     |N| string with client identification |
 
 You should make request with one of the parameters:
-  1. hookahMastersId
+  1. hookahMasterId
   2. clientId
 
 Request exemples:
 
 1. Receive list of orders list by hookah master:
 
-        http://<host>:<port>/hookahMakersList?hookahMastersId=0
+        http://<host>:<port>/hookahMakersList?hookahMasterId=0
 
 Response:
 
@@ -50,7 +50,7 @@ Responce:
             "clientId":"3",
             "payment":"false",
             "amount":"334",
-            "hookahMastersId":"0",
+            "hookahMasterId":"0",
             "phone":"0"
          },
          {  
@@ -70,7 +70,7 @@ Responce:
             "clientId":"3",
             "payment":"false",
             "amount":"334",
-            "hookahMastersId":"1",
+            "hookahMasterId":"1",
             "phone":"0"
          }
       ],
