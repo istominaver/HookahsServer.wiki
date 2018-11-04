@@ -21,59 +21,70 @@ Request exemples:
 
 Response:
 
+{
+    "action":"hookahMastersList",
+    "result":"ok",
+    "reqId":"1541363078697",
+    "data":{
+      "ordersList":[
+         {
+            "clientName":"clientName",
+            "phoneNumber":"0",
+            "hookahMasterId":"0",
+            "orderId":"1541360844276",
+            "dueDate":"123",
+            "condition":"new",
+            "hookahs":[
+               {
+                  "mixId":"0"
+               }
+            ],
+            "clientId":"3",
+            "restaurantId":"0",
+            "peopleCount":"9",
+            "payment":"false",
+            "amount":"334",
+            "tableNumber":"12"
+         }
+      ],
+      "hookahMasterId":"0"
+    }
+    }
+
 2. Receive list of orders by client:
 
         http://<host>:<port>/ordersList?clientId=3
 
 Responce:
-  
-  {  
+
+    {
     "action":"hookahMastersList",
     "result":"ok",
-    "reqId":"1541140584450",
-    "data":{  
-      "ordersList":[  
-         {  
+    "reqId":"1541363164738",
+    "data":{
+      "ordersList":[
+         {
             "clientName":"clientName",
-            "orderId":"154065043",
-            "condition":"processing",
-            "hookahs":[  
-               {  
-                  "number":"1",
-                  "mixId":"3"
-               }
-            ],
-            "guestsNumber":"8",
-            "placeId":"12",
-            "time":"123",
-            "restaurantId":"0",
-            "clientId":"3",
-            "payment":"false",
-            "amount":"334",
+            "phoneNumber":"0",
             "hookahMasterId":"0",
-            "phone":"0"
-         },
-         {  
-            "clientName":"clientName",
-            "orderId":"154065043",
-            "condition":"finished",
-            "hookahs":[  
-               {  
-                  "number":"1",
-                  "mixId":"3"
+            "orderId":"1541360844276",
+            "dueDate":"123",
+            "condition":"new",
+            "hookahs":[
+               {
+                  "mixId":"0"
                }
             ],
-            "guestsNumber":"1",
-            "placeId":"12",
-            "time":"234",
-            "restaurantId":"0",
             "clientId":"3",
+            "restaurantId":"0",
+            "peopleCount":"9",
             "payment":"false",
             "amount":"334",
-            "hookahMasterId":"1",
-            "phone":"0"
+            "tableNumber":"12"
          }
       ],
       "clientId":"3"
     }
     }
+  
+    
