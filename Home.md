@@ -22,7 +22,7 @@ Requests :
 
 * **auth**
 
-* **orderAmountCounting**
+* [orderAmountCounting](https://github.com/istominaver/HookahsServer/wiki/orderAmountCounting-request)
 
 Every **response** contains next core parameters:
 
