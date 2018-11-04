@@ -38,7 +38,7 @@ Request exemples:
 
 Response:
 
-{
+    {
     "action":"hookahMastersList",
     "result":"ok",
     "reqId":"1541363078697",
