@@ -24,7 +24,7 @@ Requests :
 
 * **orderAmountCounting**
 
-Every **response** consists from the next parameters:
+Every **response** contains the next parameters:
 
 | Name        | Value           | Sample           |
 | ------------- |:-------------:|:-------------:|  
