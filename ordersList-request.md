@@ -16,7 +16,7 @@ You should make request with one of the parameters:
 **Response parameters** : see core parameters on [Home page](https://github.com/istominaver/HookahsServer/wiki).
 
 **Response data**:
-ordersList - list of orders objects, that consist next parameters:
+ordersList - list of orders objects, that contains next parameters:
 
 | Name        | Required           | Value           |
 | :------------- |:-------------:|:-------------| 
