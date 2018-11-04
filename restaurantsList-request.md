@@ -6,12 +6,8 @@ Path : **/restaurantsList**
 
 **Response data**:
 
-| Name        | Value           | Sample           |
-| ------------- |:-------------:|:-------------:|  
-| restaurants     | array that indicates what kind of request was done | "mixesList" |
-| result     | string that indicates if result of request execution was success or not | "ok" |
-| reqId     | string with unique request identifier | "1540760755020" |
-| data     | object that includes the results of request execution | _see sample of response data in any request description, for example_ [restaurantsList](https://github.com/istominaver/HookahsServer/wiki/restaurantsList-request) |
+- restaurants - array of restaurants, that include restaurants objects
+- restaurantsObject
 
 Response example:
 
