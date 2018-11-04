@@ -51,11 +51,7 @@ Response:
             "orderId":"1541360844276",
             "dueDate":"123",
             "condition":"new",
-            "hookahs":[
-               {
-                  "mixId":"0"
-               }
-            ],
+            "hookahs":["0"],
             "clientId":"3",
             "restaurantId":"0",
             "peopleCount":"9",
@@ -87,11 +83,7 @@ Responce:
             "orderId":"1541360844276",
             "dueDate":"123",
             "condition":"new",
-            "hookahs":[
-               {
-                  "mixId":"0"
-               }
-            ],
+            "hookahs":["0"],
             "clientId":"3",
             "restaurantId":"0",
             "peopleCount":"9",
