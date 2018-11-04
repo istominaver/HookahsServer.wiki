@@ -11,6 +11,8 @@ Request body parameters:
 | clientId     |Y| string with client identifier |
 | clientId     |Y| string with client identifier |
 | clientId     |Y| string with client identifier |
+| clientId     |Y| string with client identifier |
+| clientId     |Y| string with client identifier |
 
 Request body example:
 
