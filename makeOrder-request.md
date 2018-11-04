@@ -10,7 +10,7 @@ Request body parameters:
 | clientName     |Y| string with client name |
 | peopleCount     |Y| string with number of people, who smoke |
 | hookahMasterId     |Y| string with hookah master identifier, who makes hookah |
-| hookahs     |Y| list with hookah info, received from [hookahMenu request](https://github.com/istominaver/HookahsServer/wiki/hookahMenu-request) |
+| hookahs     |Y| list of hookahs info, received from [hookahMenu request](https://github.com/istominaver/HookahsServer/wiki/hookahMenu-request) |
 | phoneNumber     |Y| string with client phone number, who makes order |
 | tableNumber     |Y| string with table number, where client sits |
 | restaurantId     |Y| string with restaurant identification, restaurantId from [restaurantsList request](https://github.com/istominaver/HookahsServer/wiki/restaurantsList-request) |
@@ -58,3 +58,5 @@ Request body example:
     "restaurantId": "0",
     "dueDate": "123"
     }
+
+Response example: ...
