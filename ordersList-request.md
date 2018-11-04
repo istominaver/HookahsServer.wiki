@@ -24,7 +24,7 @@ ordersList - list of orders objects, that consist next parameters:
 | clientName     |Y| string with client name |
 | peopleCount     |Y| string with number of people, who smoke |
 | hookahMasterId     |Y| string with hookah master identifier, who makes hookah |
-| hookahs     |Y| list of hookahs info, received from [hookahMenu request](https://github.com/istominaver/HookahsServer/wiki/hookahMenu-request) |
+| hookahs     |Y| list of mixes identifiers, mixId from [hookahMenu request](https://github.com/istominaver/HookahsServer/wiki/hookahMenu-request) |
 | phoneNumber     |Y| string with client phone number, who makes order |
 | tableNumber     |Y| string with table number, where client sits |
 | restaurantId     |Y| string with restaurant identification, restaurantId from [restaurantsList request](https://github.com/istominaver/HookahsServer/wiki/restaurantsList-request) |
