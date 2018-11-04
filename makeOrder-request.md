@@ -2,7 +2,14 @@ Method : **post**
 
 Path : **/makeOrder**
 
-Request body:
+Request body parameters:
+
+| Name        | Required           | Value           |
+| :------------- |:-------------:|:-------------| 
+| amount     |Y| string with amount of order, received from [orderAmountCounting request](https://github.com/istominaver/HookahsServer/wiki/orderAmountCounting-request) |
+| city     |N| string with city name (Cyrillic) |
+
+Request body example:
 
     {
     "amount": "334",
