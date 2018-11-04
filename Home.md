@@ -31,7 +31,7 @@ Every **response** contains next parameters:
 | action     | string that indicates what kind of request was done | "mixesList" |
 | result     | string that indicates if result of request execution was success or not | "ok" |
 | reqId     | string with unique request identifier | "1540760755020" |
-| data     | object that includes the results of request execution | ХХ there needs to be an example of data object XX |
+| data     | object that includes the results of request execution | see examples of response data in any request |
 
 
 
