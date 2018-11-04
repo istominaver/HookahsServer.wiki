@@ -2,7 +2,7 @@
 
 Protocol : **http**
 
-Host (test) : **localhost**
+Test host : **a72eac1c.ngrok.io**
 
 Port : **8081** 
 
@@ -21,6 +21,9 @@ Requests :
 * **estimate**
 
 * **auth**
+
+* **orderAmountCounting**
+
 
 
 
