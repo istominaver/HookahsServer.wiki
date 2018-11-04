@@ -8,16 +8,39 @@ Request body:
     "amount": "334",
     "clientId": "3",
     "clientName": "clientName",
-    "guestsNumber": "8",
-    "hookahMastersId": "0",
+    "peopleCount": "9",
+    "hookahMasterId": "0",
     "hookahs": [
       {
-        "mixId": "3",
-        "number": "1"
-      }
+      "categoryId": "sour",
+      "description": "Нужно взбодриться, проснуться или зарядиться энергией для новых свершений? Аромат лимона, апельсина и грейпфрута непременно пробудит активность и поднимет настроение.",
+      "filling": "water",
+      "hookahBowl": "clay",
+      "imageURL": "https://infohookah.ru/wp-content/uploads/2017/12/680035-citrus-8fcd7.jpg",
+      "likes": 17,
+      "mixId": "0",
+      "name": "Цитрусовый",
+      "price": 222,
+      "restaurantId": "0",
+      "strength": "middle",
+      "tabacco": [
+        {
+        "brand": "Serbetli",
+        "sort": "Грейпфрут"
+        },
+        {
+        "brand": "Serbetli",
+        "sort": "Лимон"
+        },
+        {
+        "brand": "Afzal",
+        "sort": "Апельсин"
+        }
+      ]
+    }
     ],
-    "phone": "0",
-    "placeId": "12",
+    "phoneNumber": "0",
+    "tableNumber": "12",
     "restaurantId": "0",
-    "time": "123"
+    "dueDate": "123"
     }
