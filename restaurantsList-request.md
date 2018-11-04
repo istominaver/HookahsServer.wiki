@@ -2,7 +2,7 @@ Method : **get**
 
 Path : **/restaurantsList**
 
-Response parameters: see core parameters on Home page
+Response parameters: see core parameters on [Home page](https://github.com/istominaver/HookahsServer/wiki)
 
 Response data:
 
