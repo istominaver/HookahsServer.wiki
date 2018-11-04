@@ -17,6 +17,7 @@ You should make request with one of the parameters:
 
 **Response data**:
 ordersList - list of orders objects, that consist next parameters:
+
 | Name        | Required           | Value           |
 | :------------- |:-------------:|:-------------| 
 | amount     |Y| string with amount of order, received from [orderAmountCounting request](https://github.com/istominaver/HookahsServer/wiki/orderAmountCounting-request) |
