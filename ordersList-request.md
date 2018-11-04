@@ -13,6 +13,13 @@ You should make request with one of the parameters:
   1. hookahMasterId
   2. clientId
 
+**Response parameters** : see core parameters on [Home page](https://github.com/istominaver/HookahsServer/wiki).
+
+**Response data**:
+ordersList - list of orders objects, that consist next parameters:
+
+
+
 Request exemples:
 
 1. Receive list of orders list by hookah master:
