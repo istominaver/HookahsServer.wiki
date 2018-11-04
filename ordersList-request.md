@@ -17,8 +17,17 @@ You should make request with one of the parameters:
 
 **Response data**:
 ordersList - list of orders objects, that consist next parameters:
-
-
+| Name        | Required           | Value           |
+| :------------- |:-------------:|:-------------| 
+| amount     |Y| string with amount of order, received from [orderAmountCounting request](https://github.com/istominaver/HookahsServer/wiki/orderAmountCounting-request) |
+| clientName     |Y| string with client name |
+| peopleCount     |Y| string with number of people, who smoke |
+| hookahMasterId     |Y| string with hookah master identifier, who makes hookah |
+| hookahs     |Y| list of hookahs info, received from [hookahMenu request](https://github.com/istominaver/HookahsServer/wiki/hookahMenu-request) |
+| phoneNumber     |Y| string with client phone number, who makes order |
+| tableNumber     |Y| string with table number, where client sits |
+| restaurantId     |Y| string with restaurant identification, restaurantId from [restaurantsList request](https://github.com/istominaver/HookahsServer/wiki/restaurantsList-request) |
+| dueDate     |Y| string with date of order |
 
 Request exemples:
 
