@@ -41,28 +41,41 @@ Request exemples:
 Response:
 
     {
-    "action":"hookahMastersList",
-    "result":"ok",
-    "reqId":"1541363078697",
-    "data":{
-      "ordersList":[
-         {
-            "clientName":"clientName",
-            "phoneNumber":"0",
-            "hookahMasterId":"0",
-            "orderId":"1541360844276",
-            "dueDate":"123",
-            "condition":"new",
-            "hookahs":["0"],
-            "clientId":"3",
-            "restaurantId":"0",
-            "peopleCount":"9",
-            "payment":"false",
-            "amount":"334",
-            "tableNumber":"12"
-         }
-      ],
-      "hookahMasterId":"0"
+    "action": "ordersList",
+    "result": "ok",
+    "reqId": "1542571953564",
+    "data": {
+        "ordersList": [
+            {
+                "clientName": "clientName",
+                "phoneNumber": "0",
+                "hookahMasterId": "0",
+                "orderId": "1542571868538",
+                "dueDate": "123",
+                "condition": "new",
+                "hookahs": [
+                    {
+                        "name": "Цитрусовый",
+                        "mixId": "0"
+                    }
+                ],
+                "hookahMasterInfo": {
+                    "hookahMasterName": "Alex",
+                    "hookahMasterImageUrl": "https://i.ytimg.com/vi/TmydKDeC_CY/maxresdefault.jpg"
+                },
+                "clientId": "3",
+                "restaurantId": "1",
+                "peopleCount": "9",
+                "payment": "false",
+                "amount": "334",
+                "restaurantInfo": {
+                    "restaurantName": "Голый шеф",
+                    "restaurantImageUrl": "https://media-cdn.tripadvisor.com/media/photo-s/0b/49/4c/ec/caption.jpg"
+                },
+                "tableNumber": "12"
+            }
+        ],
+        "clientId": "3"
     }
     }
 
@@ -73,28 +86,41 @@ Response:
 Responce:
 
     {
-    "action":"hookahMastersList",
-    "result":"ok",
-    "reqId":"1541363164738",
-    "data":{
-      "ordersList":[
-         {
-            "clientName":"clientName",
-            "phoneNumber":"0",
-            "hookahMasterId":"0",
-            "orderId":"1541360844276",
-            "dueDate":"123",
-            "condition":"new",
-            "hookahs":["0"],
-            "clientId":"3",
-            "restaurantId":"0",
-            "peopleCount":"9",
-            "payment":"false",
-            "amount":"334",
-            "tableNumber":"12"
-         }
-      ],
-      "clientId":"3"
+    "action": "ordersList",
+    "result": "ok",
+    "reqId": "1542571953564",
+    "data": {
+        "ordersList": [
+            {
+                "clientName": "clientName",
+                "phoneNumber": "0",
+                "hookahMasterId": "0",
+                "orderId": "1542571868538",
+                "dueDate": "123",
+                "condition": "new",
+                "hookahs": [
+                    {
+                        "name": "Цитрусовый",
+                        "mixId": "0"
+                    }
+                ],
+                "hookahMasterInfo": {
+                    "hookahMasterName": "Alex",
+                    "hookahMasterImageUrl": "https://i.ytimg.com/vi/TmydKDeC_CY/maxresdefault.jpg"
+                },
+                "clientId": "3",
+                "restaurantId": "1",
+                "peopleCount": "9",
+                "payment": "false",
+                "amount": "334",
+                "restaurantInfo": {
+                    "restaurantName": "Голый шеф",
+                    "restaurantImageUrl": "https://media-cdn.tripadvisor.com/media/photo-s/0b/49/4c/ec/caption.jpg"
+                },
+                "tableNumber": "12"
+            }
+        ],
+        "clientId": "3"
     }
     }
   
