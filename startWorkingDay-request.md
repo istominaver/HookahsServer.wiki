@@ -7,7 +7,7 @@ Query parameters:
 | Name        | Required           | Value           |
 | :------------- |:-------------:|:-------------| 
 | hookahMasterId     |Y| string with hookah master identifier, who makes hookah |
-| restaurantId     |N| string with restaurant identification, restaurantId from [restaurantsList request](https://github.com/istominaver/HookahsServer/wiki/restaurantsList-request) |
+| restaurantId     |Y| string with restaurant identification, restaurantId from [restaurantsList request](https://github.com/istominaver/HookahsServer/wiki/restaurantsList-request) |
 
 Request body example:
 
