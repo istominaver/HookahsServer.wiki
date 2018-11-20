@@ -22,7 +22,7 @@ Requests :
 
 * **auth**
 
-* **startWorkingDay**
+* [startWorkingDay](https://github.com/istominaver/HookahsServer/wiki/startWorkingDay-request)
 
 * [orderAmountCounting](https://github.com/istominaver/HookahsServer/wiki/orderAmountCounting-request)
 
