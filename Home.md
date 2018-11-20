@@ -24,6 +24,8 @@ Requests :
 
 * [startWorkingDay](https://github.com/istominaver/HookahsServer/wiki/startWorkingDay-request)
 
+* [endWorkingDay](https://github.com/istominaver/HookahsServer/wiki/endWorkingDay-request)
+
 * [orderAmountCounting](https://github.com/istominaver/HookahsServer/wiki/orderAmountCounting-request)
 
 Every **response** contains next core parameters:
