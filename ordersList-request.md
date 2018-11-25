@@ -45,39 +45,57 @@ Response:
     {
     "action": "ordersList",
     "result": "ok",
-    "reqId": "1542571953564",
+    "reqId": "1543177545311",
     "data": {
         "ordersList": [
             {
                 "clientName": "clientName",
                 "phoneNumber": "0",
+                "hookahMasterName": "Alex",
                 "hookahMasterId": "0",
-                "orderId": "1542571868538",
+                "orderId": "1543177090775",
                 "dueDate": "123",
+                "restaurantImageURL": "https://objor.com/uploads/posts/2018-2/8485-1-5a7dcb4e6b7ad.jpeg",
                 "condition": "new",
                 "hookahs": [
                     {
+                        "filling": "water",
+                        "hookahBowl": "clay",
+                        "strength": "middle",
+                        "mixId": "0",
+                        "price": 222,
+                        "imageURL": "https://infohookah.ru/wp-content/uploads/2017/12/680035-citrus-8fcd7.jpg",
                         "name": "Цитрусовый",
-                        "mixId": "0"
+                        "tabacco": [
+                            {
+                                "brand": "Serbetli",
+                                "sort": "Грейпфрут"
+                            },
+                            {
+                                "brand": "Serbetli",
+                                "sort": "Лимон"
+                            },
+                            {
+                                "brand": "Afzal",
+                                "sort": "Апельсин"
+                            }
+                        ],
+                        "description": "Нужно взбодриться, проснуться или зарядиться энергией для новых свершений? Аромат лимона, апельсина и грейпфрута непременно пробудит активность и поднимет настроение.",
+                        "categoryId": "sour",
+                        "likes": 17
                     }
                 ],
-                "hookahMasterInfo": {
-                    "hookahMasterName": "Alex",
-                    "hookahMasterImageUrl": "https://i.ytimg.com/vi/TmydKDeC_CY/maxresdefault.jpg"
-                },
                 "clientId": "3",
                 "restaurantId": "1",
+                "restaurantName": "Кальян Бар Терки",
                 "peopleCount": "9",
                 "payment": "false",
                 "amount": "334",
-                "restaurantInfo": {
-                    "restaurantName": "Голый шеф",
-                    "restaurantImageUrl": "https://media-cdn.tripadvisor.com/media/photo-s/0b/49/4c/ec/caption.jpg"
-                },
+                "hookahMasterImageURL": "http://s1.fotokto.ru/photo/full/325/3255436.jpg",
                 "tableNumber": "12"
             }
         ],
-        "clientId": "3"
+        "hookahMasterId": "0"
     }
     }
 
