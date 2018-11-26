@@ -1,3 +1,5 @@
+Purpose : get list of restaurants
+
 Method : **get**
 
 Path : **/restaurantsList**
