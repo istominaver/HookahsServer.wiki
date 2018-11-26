@@ -2,7 +2,7 @@
 
 Protocol : **http**
 
-Test host : **f0bba508.ngrok.io**
+Test host : **localhost**
 
 Port : **8081** 
 
