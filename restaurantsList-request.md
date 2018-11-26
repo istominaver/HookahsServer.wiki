@@ -1,8 +1,12 @@
-Purpose : get list of restaurants
+Назначение : Получение списка заведений
+
+## REQUEST
 
 Method : **get**
 
 Path : **/restaurantsList**
+
+Parameters:
 
 **Response parameters** : see core parameters on [Home page](https://github.com/istominaver/HookahsServer/wiki).
 
