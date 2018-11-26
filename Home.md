@@ -6,7 +6,7 @@ Test host : **localhost**
 
 Port : **8081** 
 
-Requests :
+Client requests :
  
 * [restaurantsList](https://github.com/istominaver/HookahsServer/wiki/restaurantsList-request)
 
@@ -27,6 +27,8 @@ Requests :
 * [endWorkingDay](https://github.com/istominaver/HookahsServer/wiki/endWorkingDay-request)
 
 * [orderAmountCounting](https://github.com/istominaver/HookahsServer/wiki/orderAmountCounting-request)
+
+Employee requests :
 
 Every **response** contains next core parameters:
 
