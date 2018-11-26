@@ -6,11 +6,9 @@ Test host : **localhost**
 
 Port : **8081** 
 
-Client requests :
- 
-* [restaurantsList](https://github.com/istominaver/HookahsServer/wiki/restaurantsList-request)
+General requests :
 
-* [makeOrder](https://github.com/istominaver/HookahsServer/wiki/makeOrder-request)
+* [restaurantsList](https://github.com/istominaver/HookahsServer/wiki/restaurantsList-request)
 
 * [hookahMenu](https://github.com/istominaver/HookahsServer/wiki/hookahMenu-request)
 
@@ -18,17 +16,21 @@ Client requests :
 
 * [hookahMastersList](https://github.com/istominaver/HookahsServer/wiki/hookahMastersList-request)
 
+Client requests :
+ 
+* [makeOrder](https://github.com/istominaver/HookahsServer/wiki/makeOrder-request)
+
 * **estimate**
 
 * **auth**
 
-* [startWorkingDay](https://github.com/istominaver/HookahsServer/wiki/startWorkingDay-request)
-
-* [endWorkingDay](https://github.com/istominaver/HookahsServer/wiki/endWorkingDay-request)
-
 * [orderAmountCounting](https://github.com/istominaver/HookahsServer/wiki/orderAmountCounting-request)
 
 Employee requests :
+
+* [startWorkingDay](https://github.com/istominaver/HookahsServer/wiki/startWorkingDay-request)
+
+* [endWorkingDay](https://github.com/istominaver/HookahsServer/wiki/endWorkingDay-request)
 
 Every **response** contains next core parameters:
 
