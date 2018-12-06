@@ -26,24 +26,24 @@ Request body example:
 Response example: 
  - successful response example:
 
-    {
-    "action": "checkConfirmationCode",
-    "result": "ok",
-    "reqId": "1544133751785",
-    "data": {
-        "clientId": "1544133718526",
-        "state": "authorized"
-    }
-    }
+        {
+        "action": "checkConfirmationCode",
+        "result": "ok",
+        "reqId": "1544133751785",
+        "data": {
+            "clientId": "1544133718526",
+            "state": "authorized"
+        }
+        }
 
 - response example with error:
 
-    {
-    "action": "checkConfirmationCode",
-    "result": "error",
-    "reqId": "1544136328699",
-    "error": "Не верный код подтверждения."
-    }
+        {
+        "action": "checkConfirmationCode",
+        "result": "error",
+        "reqId": "1544136328699",
+        "error": "Не верный код подтверждения."
+        }
 
 Possible errors:
 
