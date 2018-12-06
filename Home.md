@@ -22,7 +22,7 @@ Client requests :
 
 * **estimate**
 
-* **auth**
+* [clientAuth](https://github.com/istominaver/HookahsServer/wiki/clientAuth-request)
 
 * [orderAmountCounting](https://github.com/istominaver/HookahsServer/wiki/orderAmountCounting-request)
 
