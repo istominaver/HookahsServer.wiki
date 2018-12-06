@@ -24,6 +24,7 @@ Request body example:
     }
 
 Response example: 
+ - successful response example:
 
     {
     "action": "checkConfirmationCode",
@@ -35,4 +36,19 @@ Response example:
     }
     }
 
-Possible response with errors:
+- response example with error:
+
+    {
+    "action": "checkConfirmationCode",
+    "result": "error",
+    "reqId": "1544136328699",
+    "error": "Не верный код подтверждения."
+    }
+
+Possible errors:
+
+| Error        | Following action           |
+| :------------- |:-------------:|
+| Не верный код подтверждения.| Client should enter the code again|
+| Срок действия временного кода истек.| Client should be redirected on authorization|
+| Вы превысили допустимое количество попыток ввода кода подтверждения.| Client should be redirected on authorization|
