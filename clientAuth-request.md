@@ -10,15 +10,12 @@ Request body parameters:
 | name     |Y| string with client name |
 | password     |Y| string with client password (restrictions????)|
 
-Successful response parameters:
+Response parameters:
 
 | Name        | Required           | Value           |
 | :------------- |:-------------:|:-------------| 
 | clientId     |Y| generated client id |
 | state     |Y| string with state of client, can be 2 variants: "needPhoneConfirmation" - for new, unverified client, "authorized" - successfully authorized client|
-
-Possible responses with errors:
-
 
 Request body example:
 
@@ -28,7 +25,7 @@ Request body example:
 	"password":"tes0t2"
     }
 
-Successful response example: 
+Response example: 
 
     {
     "action": "clientAuth",
@@ -39,5 +36,3 @@ Successful response example:
         "state": "needPhoneConfirmation"
     }
     }
-
-Errors response exemple:
