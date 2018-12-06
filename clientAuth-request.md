@@ -15,7 +15,9 @@ Response parameters:
 | Name        | Required           | Value           |
 | :------------- |:-------------:|:-------------| 
 | clientId     |Y| generated client id |
-| state     |Y| string with state of client, can be 2 variants: "_needPhoneConfirmation_" - for new, unverified client, "_authorized_" - successfully authorized client|
+| state     |Y| string with state of client, can be 2 variants: 
+"_needPhoneConfirmation_" - for new, unverified client, 
+"_authorized_" - successfully authorized client|
 
 Request body example:
 
