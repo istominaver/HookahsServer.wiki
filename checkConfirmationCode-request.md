@@ -34,3 +34,5 @@ Response example:
         "state": "authorized"
     }
     }
+
+Possible response with errors:
