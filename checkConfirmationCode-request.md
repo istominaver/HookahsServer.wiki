@@ -7,7 +7,7 @@ Request body parameters:
 | Name        | Required           | Value           |
 | :------------- |:-------------:|:-------------| 
 | phone     |Y| string with client phone number (format??) |
-| confirmationCode     |Y| 6 digit number, generated in [clientAuth request] (https://github.com/istominaver/HookahsServer/wiki/clientAuth-request) |
+| confirmationCode     |Y| 6 digit number, generated in [clientAuth request](https://github.com/istominaver/HookahsServer/wiki/clientAuth-request) |
 
 Response parameters:
 
