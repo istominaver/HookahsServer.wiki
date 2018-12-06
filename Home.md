@@ -24,6 +24,8 @@ Client requests :
 
 * [clientAuth](https://github.com/istominaver/HookahsServer/wiki/clientAuth-request)
 
+* [checkConfirmationCode](https://github.com/istominaver/HookahsServer/wiki/checkConfirmationCode-request)
+
 * [orderAmountCounting](https://github.com/istominaver/HookahsServer/wiki/orderAmountCounting-request)
 
 Employee requests :
