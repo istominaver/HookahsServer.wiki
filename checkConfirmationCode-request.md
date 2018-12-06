@@ -47,8 +47,8 @@ Response example:
 
 Possible errors:
 
-| Error| Following action           |
-|:--------|:-------------|
+|Error| Following action           |
+|:----|:-------------|
 | Не верный код подтверждения.| Client should enter the code again|
 | Срок действия временного кода истек.| Client should be redirected on authorization|
 | Вы превысили допустимое количество попыток ввода кода подтверждения.| Client should be redirected on authorization|
