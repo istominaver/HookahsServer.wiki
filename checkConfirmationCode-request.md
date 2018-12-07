@@ -45,7 +45,7 @@ Response example:
         "error": {
             "errorType": "consumer",
             "errorCode": "confirmationCodeInputError",
-            "errorText": "Неверный код подтверждения, попробуйте снова"
+            "errorText": "Неверный код подтверждения, попробуйте снова."
         }
         }
 
