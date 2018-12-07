@@ -25,7 +25,7 @@ Request body example:
 	"password":"tes0t2"
     }
 
-Response example: 
+Success response example: 
 
     {
     "action": "clientAuth",
@@ -36,3 +36,5 @@ Response example:
         "state": "needPhoneConfirmation"
     }
     }
+
+Response example with error: 
