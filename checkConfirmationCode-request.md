@@ -49,6 +49,6 @@ Possible consumer errors:
 
 | errorCode        | errorText           | Following action           |
 | :-------------: |:-------------|:-------------| 
-| confirmationCodeInputError     |Не верный код подтверждения.| Client should enter the code again |
+| confirmationCodeInputError     |Неверный код подтверждения, попробуйте снова| Client should enter the code again |
 | enterConfirmationCodeTimeout| Срок действия временного кода истек.| Client should be redirected on authorization|
 | confirmationCodeInputLimit| Вы превысили допустимое количество попыток ввода кода подтверждения.| Client should be redirected on authorization|
