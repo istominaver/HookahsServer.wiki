@@ -10,7 +10,7 @@ Request body parameters:
 | name     |Y| string with client name |
 | password     |Y| string with client password (restrictions????)|
 
-Response parameters:
+Success response parameters:
 
 | Name        | Required           | Value           |
 | :------------- |:-------------:|:-------------| 
@@ -39,7 +39,7 @@ Success response example:
 
 Response example with error: 
 
-   {
+    {
     "action": "clientAuth",
     "result": "error",
     "reqId": "1544209707619",
