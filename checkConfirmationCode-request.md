@@ -41,8 +41,12 @@ Response example:
         {
         "action": "checkConfirmationCode",
         "result": "error",
-        "reqId": "1544136328699",
-        "error": "Не верный код подтверждения."
+        "reqId": "1544208358207",
+        "error": {
+            "errorType": "consumer",
+            "errorCode": "confirmationCodeInputError",
+            "errorText": "Неверный код подтверждения, попробуйте снова"
+        }
         }
 
 Possible consumer errors:
