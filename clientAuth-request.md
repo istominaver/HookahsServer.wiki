@@ -38,3 +38,14 @@ Success response example:
     }
 
 Response example with error: 
+
+   {
+    "action": "clientAuth",
+    "result": "error",
+    "reqId": "1544209707619",
+    "error": {
+        "errorType": "consumer",
+        "errorCode": "authIncomingDataError",
+        "errorText": "Не верный логин или пароль."
+    }
+    }
