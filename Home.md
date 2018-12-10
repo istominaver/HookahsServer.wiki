@@ -44,8 +44,24 @@ Every **response** contains next core parameters:
 | data     | object that includes the results of request execution | _see sample of response data in any request description, for example_ [restaurantsList](https://github.com/istominaver/HookahsServer/wiki/restaurantsList-request) |
 
 
-
-
-
+Response with query error:
+    {
+    "status": 400,
+    "statusText": "Bad Request",
+    "errors": [
+        {
+            "field": [
+                "restaurantId"
+            ],
+            "location": "query",
+            "messages": [
+                "\"restaurantId\" is required"
+            ],
+            "types": [
+                "any.required"
+            ]
+        }
+    ]
+    }
 
 
