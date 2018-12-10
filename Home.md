@@ -45,6 +45,7 @@ Every **response** contains next core parameters:
 
 
 Response with query error:
+
     {
     "status": 400,
     "statusText": "Bad Request",
