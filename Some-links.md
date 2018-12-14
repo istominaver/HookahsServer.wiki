@@ -1,0 +1,1 @@
+[Флоу авторизации](https://docs.google.com/spreadsheets/d/1gLmGlnCrKxkZGPMu0Saq-R9_F-dGA8F5ckCprUecz5U/edit#gid=0)
