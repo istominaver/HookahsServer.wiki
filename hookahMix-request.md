@@ -8,7 +8,6 @@
     "hookahBowl": "clay",
     "restaurantId": "1",
     "imageURL": "https://infohookah.ru/wp-content/uploads/2017/12/680035-citrus-8fcd7.jpg",
-    "likes": 17,
     "mixId": "0",
     "name": "Цитрусовый",
     "price": 222,
