@@ -29,7 +29,7 @@
 
     response
     {
-    "action": "hookahMenu",
+    "action": "hookahMix",
     "result": "ok",
     "reqId": "1544917804813",
     "data": {
