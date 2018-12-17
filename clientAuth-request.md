@@ -6,9 +6,8 @@ Request body parameters:
 
 | Name        | Required           | Value           |
 | :------------- |:-------------:|:-------------| 
-| phone     |Y| string with client phone number (format??) |
+| phone     |Y| string with client phone number (12 digits without any other characters) |
 | name     |Y| string with client name |
-| password     |Y| string with client password (restrictions????)|
 
 Success response parameters:
 
