@@ -6,7 +6,7 @@ Request body parameters:
 
 | Name        | Required           | Value           |
 | :------------- |:-------------:|:-------------| 
-| phone     |Y| string with client phone number (format??) |
+| phone     |Y| string with client phone number (12 digits without any other characters, only Ukrainian numbers are accepted) |
 | confirmationCode     |Y| 6 digit number, generated in [clientAuth request](https://github.com/istominaver/HookahsServer/wiki/clientAuth-request) |
 
 Response parameters:
