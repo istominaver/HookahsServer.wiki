@@ -6,7 +6,8 @@ Request body parameters:
 
 | Name        | Required           | Value           |
 | :------------- |:-------------:|:-------------| 
-| phone     |Y| string with client phone number (12 digits without any other characters) |
+| phone     |Y| string with client phone number (12 digits without any other characters, only Ukrainian numbers 
+are accepted) |
 | name     |Y| string with client name |
 
 Success response parameters:
