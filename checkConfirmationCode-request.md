@@ -19,7 +19,7 @@ Response parameters:
 Request body example:
 
     {
-    "phone":"380504511016",
+    "phone":"380504511076",
     "confirmationCode":"650934"
     }
 
@@ -32,7 +32,8 @@ Response example:
         "reqId": "1544133751785",
         "data": {
             "clientId": "1544133718526",
-            "state": "authorized"
+            "name": "Рит",
+            "phone": "380504511076"
         }
         }
 
