@@ -34,6 +34,8 @@ Employee requests :
 
 * [endWorkingDay](https://github.com/istominaver/HookahsServer/wiki/endWorkingDay-request)
 
+* [hookahMix](https://github.com/istominaver/HookahsServer/wiki/hookahMix-request)
+
 Every **response** contains next core parameters:
 
 | Name        | Value           | Sample           |
