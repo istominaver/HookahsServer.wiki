@@ -1,10 +1,12 @@
 post
 /resendConfirmationCode
 
-request :
+request : 
+
     { "phone":"380504511076" }
 
 success :
+
 {
     "action": "resendConfirmationCode",
     "result": "ok",
